@@ -1,0 +1,4 @@
+P02 Lakshmi Devi (67, APPOINTMENT)
+Token 1 IN_PERSON at 2027-01-04T09:00
+Bill Rs 300.00 PENDING
+Rejected: Bill needs an appointment and amount >= 0

@@ -1,0 +1,6 @@
+free slot, {T,F,F}   : 1
+free slot, all full  : -1
+free slot, no slots  : -1
+next, mixed priority : token 3
+next, equal priority : token 5
+next, empty queue    : -1

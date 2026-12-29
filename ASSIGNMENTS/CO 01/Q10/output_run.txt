@@ -1,0 +1,29 @@
+== Registration ==
+OK       P01 Ravi Kumar (34, WALKIN)
+OK       P02 Lakshmi Devi (67, APPOINTMENT)
+OK       P03 Farhan Ali (29, APPOINTMENT)
+OK       P04 Selvi Raj (52, EMERGENCY)
+OK       P05 Joseph Mathew (41, APPOINTMENT)
+OK       P06 Kavya Nair (22, WALKIN)
+REJECTED P07,Bad Age,150,WALKIN,false -> Age must be 0 to 120, got 150
+REJECTED ,No Id,30,WALKIN,false -> ID must not be blank
+REJECTED P01,Duplicate Person,40,WALKIN,false -> Duplicate patient ID P01
+REJECTED P08,Text Age,abc,WALKIN,false -> Age is not a number: abc
+
+== Token allocation ==
+Token 1 -> Ravi Kumar with Dr. Meena at 09:00 IN_PERSON
+Token 2 -> Lakshmi Devi with Dr. Meena at 09:20 IN_PERSON
+Token 3 -> Farhan Ali with Dr. Meena at 09:40 IN_PERSON
+Token 4 -> Joseph Mathew with Dr. Arun at 10:00 TELE
+P06: No slot available for Dr. Meena
+Token 5 -> Selvi Raj with Dr. Meena at 09:05 IN_PERSON
+
+== Queue and billing ==
+Token 5 Selvi Raj priority=1 Rs 300.00 PAID
+Token 2 Lakshmi Devi priority=2 Rs 150.00 PENDING
+Token 3 Farhan Ali priority=3 Rs 300.00 PAID
+Token 4 Joseph Mathew priority=3 Rs 180.00 PAID
+Token 1 Ravi Kumar priority=4 Rs 300.00 PAID
+
+== Daily summary ==
+Branch CHC-A 2027-01-04 | registered=6 waiting=0 bills=5 tele=1 billed=Rs 1230.00 collected=Rs 1080.00

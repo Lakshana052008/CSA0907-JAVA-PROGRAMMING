@@ -1,0 +1,5 @@
+static: branch A token 1, branch B token 2
+instance: branch A token 1, branch B token 1
+patients created (static) = 2
+still reachable through alias: P1 A (20, WALKIN)
+count after dropping references = 2

@@ -1,0 +1,11 @@
+Dr. Meena slots=09:00 09:20 09:40 waiting=[1, 2, 3]
+Dr. Arun slots=10:00 10:30 waiting=[4]
+Dr. Priya slots=14:00 waiting=[]
+Parsed age      : 67
+Parsed time     : 2027-01-04T09:20
+Widening        : int 7 -> long 7
+Narrowing       : (int) 299.99 = 299
+double 0.1+0.2  : 0.30000000000000004
+BigDecimal      : 0.3
+int overflow    : -2147483648
+addExact        : integer overflow

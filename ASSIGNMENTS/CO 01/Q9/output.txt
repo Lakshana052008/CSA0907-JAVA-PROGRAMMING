@@ -1,0 +1,6 @@
+invalid age: rejected - Age must be 0 to 120, got -5
+blank ID: rejected - ID must not be blank
+negative fee: rejected - Fee must not be negative
+first booking: accepted
+conflicting booking: rejected - Slot already booked
+state unchanged: age=34 fee=300

@@ -1,0 +1,6 @@
+WalkInPatient: Ravi -> 4
+AppointmentPatient: Farhan -> 3
+AppointmentPatient: Lakshmi -> 2
+EmergencyPatient: Selvi -> 1
+Desk 1: Ravi -> 4
+== false, equals true, set size 1

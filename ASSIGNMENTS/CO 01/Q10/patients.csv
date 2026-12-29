@@ -1,0 +1,11 @@
+id,name,age,category,subsidy
+P01,Ravi Kumar,34,WALKIN,false
+P02,Lakshmi Devi,67,APPOINTMENT,true
+P03,Farhan Ali,29,APPOINTMENT,false
+P04,Selvi Raj,52,EMERGENCY,false
+P05,Joseph Mathew,41,APPOINTMENT,true
+P06,Kavya Nair,22,WALKIN,false
+P07,Bad Age,150,WALKIN,false
+,No Id,30,WALKIN,false
+P01,Duplicate Person,40,WALKIN,false
+P08,Text Age,abc,WALKIN,false

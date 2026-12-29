@@ -1,0 +1,25 @@
+T01|Normal|Register walk-in age 34|34|34|PASS
+T02|Boundary|Age 0|0|0|PASS
+T03|Boundary|Age 120|120|120|PASS
+T04|Invalid|Age 121|IllegalArgumentException|IllegalArgumentException|PASS
+T05|Invalid|Age -1|IllegalArgumentException|IllegalArgumentException|PASS
+T06|Invalid|Blank patient ID|IllegalArgumentException|IllegalArgumentException|PASS
+T07|Boundary|Age 59 priority|4|4|PASS
+T08|Boundary|Age 60 priority|2|2|PASS
+T09|Normal|Emergency priority|1|1|PASS
+T10|Invalid|Duplicate patient ID|IllegalArgumentException|IllegalArgumentException|PASS
+T11|Normal|First token|1|1|PASS
+T12|Boundary|No slot left|IllegalStateException|IllegalStateException|PASS
+T13|Invalid|Slot index out of range|IllegalArgumentException|IllegalArgumentException|PASS
+T14|Boundary|Empty queue|null|null|PASS
+T15|Normal|Emergency before senior and walk-in|E,S,W|E,S,W|PASS
+T16|Invalid|Negative doctor fee|IllegalArgumentException|IllegalArgumentException|PASS
+T17|Normal|In-person standard fee|300.00|300.00|PASS
+T18|Invalid|Pay a bill twice|IllegalStateException|IllegalStateException|PASS
+T19|Invalid|Bill same visit twice|IllegalStateException|IllegalStateException|PASS
+T20|New req.|Tele fee (80%)|240.00|240.00|PASS
+T21|New req.|Subsidised in person (50%)|150.00|150.00|PASS
+T22|New req.|Subsidised tele|120.00|120.00|PASS
+T23|New req.|Emergency tele refused|IllegalArgumentException|IllegalArgumentException|PASS
+T24|Invalid|Same patient, two doctors, same time|IllegalStateException|IllegalStateException|PASS
+TOTAL 24/24 passed
